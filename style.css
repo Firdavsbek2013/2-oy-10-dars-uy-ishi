@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+header{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow:  5px 5px 30px #A53DFF;
+}
+
+.container{
+    width: 1320px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 30px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.nav-links li a{
+    color: black;
+}
+
+.nav-links li button{
+    padding: 12px 24px;
+    background-color: #A53DFF;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.portfolio-cards{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.portfolio-card{
+    padding: 4px 10px;
+    border-radius: 20px;
+    transition: all 0.4s linear;
+    width: 500px;
+}
+
+.portfolio-card img {
+    width: 100%;
+}
+
+.portfolio-card:hover{
+    box-shadow: 4px 4px 20px navy;
+}
+
+.p-text{
+    text-align: center;
+}
+
+.h1-text{
+    text-align: center;
+}
+
+.h2-text{
+    text-align: center;
+}
+
+.p2-text{
+    text-align: center;
+}
